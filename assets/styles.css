@@ -463,6 +463,49 @@ a { color: inherit; text-decoration: none; }
   font-weight: 400;
 }
 
+.svc-porters-by {
+  font-size: 13.5px !important;
+  letter-spacing: 0.2em;
+  color: var(--paper) !important;
+  margin-bottom: 12px;
+}
+.svc-porters-by span { display: inline-block; font-family: var(--serif-en); letter-spacing: 0.08em; }
+
+/* ============ Brand map (C-AIM / NOW) ============ */
+.brand-map {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 48px;
+  margin: -14px 0 54px;
+}
+.bm-item {
+  border-top: 2px solid var(--terracotta);
+  padding-top: 18px;
+}
+.bm-item.bm-now { border-top-color: var(--olive); }
+.bm-item dt,
+.co-name {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+}
+.bm-en {
+  display: block;
+  font-family: var(--serif-en);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  color: var(--ink-faint);
+  margin-bottom: 4px;
+}
+.bm-item dd {
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  line-height: 2;
+}
+
 /* ============ Palette ============ */
 .palette { margin-top: 58px; }
 .palette-head {
@@ -692,6 +735,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ============ Company ============ */
+.co-group + .co-group { margin-top: 64px; }
+.co-name { margin-bottom: 18px; }
 .co-table {
   border-top: 1px solid var(--hairline);
   max-width: 720px;
@@ -793,6 +838,7 @@ a { color: inherit; text-decoration: none; }
   .g-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .contact-grid { grid-template-columns: 1fr; }
   .co-table > div { grid-template-columns: 92px 1fr; gap: 14px; }
+  .brand-map { grid-template-columns: 1fr; gap: 30px; margin: -10px 0 44px; }
 
   .hero { padding-top: 70px; }
   .hero-stroke { width: 96vw; top: 12%; }
